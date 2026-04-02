@@ -21,4 +21,4 @@ callback(null,user);
 
 });
 
-}
+};
