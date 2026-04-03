@@ -1,7 +1,7 @@
 
 const bcrypt=require('bcrypt');
 const UserModel=require('../models/userModel');
-exports.registerUser= async (findUserByEmail,password,callback)=>{
+exports.registerUser= async (email,password,callback)=>{
     const hashedPassword= await bcrypt.hash(password,10);
     UserModel.createUser(email,hashedPassword,callback);
 };
