@@ -26,6 +26,7 @@ return res.status(500).json({message:"KWINJIRA BYANZE"});
  if(!user){
     return res.status(401).json({message:"Washyizemo emeyili/Ijambo banga ritariryo"})
  }
-
+const token=generateToken(user);
+res.status(200).json({token});
     });
 };
